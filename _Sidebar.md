@@ -14,7 +14,7 @@
 
 ### 📋 PROJECT DOCUMENTATION
 
-- [Business Requirements & Data Model](Business-Requirements-and-Data-Model)
+- [Business Requirements & Data Model](Business-Requirements-&-Data-Model)
 - [System Architecture & Technology Stack](System-Architecture-and-Technology-Stack)
 
 ---
